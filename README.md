@@ -9,6 +9,7 @@ My LeetCode solutions in Java and Python. Each problem folder contains the code,
 | # | Problem | Difficulty | Languages | Time | Space |
 |---|---------|------------|-----------|------|-------|
 | 217 | [Contains Duplicate](./arrays-and-hashing/217-contains-duplicate) | Easy | Java, Python | O(n) | O(n) |
+| 1 | [Two Sum](./arrays-and-hashing/1-two-sum) | Easy | Java, Python | O(n) | O(n) |
 
 ## Two Pointers
 
