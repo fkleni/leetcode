@@ -10,6 +10,7 @@ My LeetCode solutions in Java and Python. Each problem folder contains the code,
 |---|---------|------------|-----------|------|-------|
 | 217 | [Contains Duplicate](./arrays-and-hashing/217-contains-duplicate) | Easy | Java, Python | O(n) | O(n) |
 | 1 | [Two Sum](./arrays-and-hashing/1-two-sum) | Easy | Java, Python | O(n) | O(n) |
+| 242 | [Valid Anagram](./arrays-and-hashing/242-valid-anagram) | Easy | Java, Python | O(n) | O(1) |
 
 ## Two Pointers
 
