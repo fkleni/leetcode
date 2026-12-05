@@ -2,7 +2,7 @@
 
 My LeetCode solutions in Java and Python. Each problem folder contains the code, the approach, and a complexity note.
 
-**Solved: 1 / 50**
+**Solved: 4 / 50**
 
 ## Arrays & Hashing
 
